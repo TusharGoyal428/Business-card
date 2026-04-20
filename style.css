@@ -1,0 +1,30 @@
+body {
+    margin: 20px;
+
+
+}
+
+.bookimg {
+    width: 150px;
+
+}
+
+.card {
+
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    margin: 200px auto;
+    width: 400px;
+    color: #1c1c1d;
+    background-color: #dcdedf;
+    border-bottom: 5px solid #7c0b4a;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-shadow: 5px 5px 8px rgb(75, 74, 74);
+
+}
+
+.info {
+    text-align: center;
+
+}
